@@ -1,0 +1,5 @@
+com\mycompany\databaseui\PrimaryController.class
+module-info.class
+com\mycompany\databaseui\App.class
+com\mycompany\databaseui\Contact.class
+com\mycompany\databaseui\DAO.class

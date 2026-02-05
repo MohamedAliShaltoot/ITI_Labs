@@ -1,0 +1,9 @@
+# depslib dependency file v1.0
+1762168940 source:d:\lab_02_003\main.cpp
+	<iostream>
+	<windows.h>
+
+1762168940 source:d:\labs\lab_02_003\main.cpp
+	<iostream>
+	<windows.h>
+

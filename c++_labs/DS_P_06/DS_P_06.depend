@@ -1,0 +1,5 @@
+# depslib dependency file v1.0
+1764075967 source:d:\c++_labs\ds_p_06\main.cpp
+	<iostream>
+	<cstring>
+
